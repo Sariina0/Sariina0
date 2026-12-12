@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi there 👋, I'm Sarina!
 
-<!--
-**Sariina0/Sariina0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 Computer Engineering Student
 
-Here are some ideas to get you started:
+I'm interested in programming, data analysis, and software development. I enjoy learning new technologies, solving problems, and improving my technical skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Skills
+
+| Area | Skills |
+|------|--------|
+| 🐍 Programming | Python (Advanced) |
+| 📊 Data | Data Analysis, Data Mining |
+| 🗄️ Database | SQL, Database Management |
+| 🌐 Frontend | HTML, CSS |
+
+
+## 🌱 Currently Learning
+
+- Backend Development
+  - FastAPI
+- Machine Learning
+- Kubernetes
+
+Always learning, always growing, and always building. 🚀
